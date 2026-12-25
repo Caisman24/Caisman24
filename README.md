@@ -1,4 +1,4 @@
-### Hi <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25" alt="Wave"/>
+### Hi <img src="https://emojis.slackmojis.com/emojis/images/1778558690/139889/wave.gif?1778558690" width="25" alt="Wave"/>
 
 I'm a **Software Engineer** based in Romania with 4 years of professional experience.
 
